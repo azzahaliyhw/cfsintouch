@@ -22,3 +22,15 @@ function sleepPet() {
     energy += 20;
     updateStatus("I feel rested 😴");
 }
+
+function toggleTheme() {
+    document.body.classList.toggle("dark-mode");
+
+    let status = document.getElementById("petStatus");
+
+    if (document.body.classList.contains("dark-mode")) {
+        status.innerText = "Good night! 🌙";
+    } else {
+        status.innerText = "Good morning! 🌞";
+    }
+}
